@@ -1,0 +1,3 @@
+Das ist mein erster Blogartikel.
+
+Ich kann diesen Text in einer einfachen Textdatei bearbeiten. Leerzeilen erzeugen neue Absätze.
